@@ -1,0 +1,17 @@
+# Created by Gemini - FINAL CORRECTED VERSION for flutter_rust_bridge_codegen v2
+
+# Path to the root of the Rust crate.
+rust_input: "chart_core/src/api.rs"
+
+# Path for the generated Dart implementation file.
+dart_output: "flutter_app/lib/src/rust/frb_generated.dart"
+
+# Path for the generated Dart declaration file.
+dart_decl_output: "flutter_app/lib/src/rust/api.dart"
+
+# Path for the generated C header for iOS.
+c_output:
+  - "flutter_app/ios/Runner/generated.h"
+
+# The class name for the generated Dart API.
+class_name: "RustLib"
